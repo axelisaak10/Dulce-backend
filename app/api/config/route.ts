@@ -20,6 +20,6 @@ export async function OPTIONS() {
  */
 export async function GET() {
   return cors(NextResponse.json({
-    startDate: process.env.LOVE_START_DATE ?? '2025-03-15T00:00:00',
+    startDate: process.env.LOVE_START_DATE ?? '2026-02-19T00:00:00',
   }));
 }
